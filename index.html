@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Adithya Peramuna’s portfolio of data science and software development projects, including Smart Bundle Optimizer.">
+  <meta name="theme-color" content="#f8f7f0">
+  <title>Adithya Peramuna | Data Science Portfolio</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="identity" href="#top" aria-label="Adithya Peramuna, home">
+        <span class="monogram" aria-hidden="true">AP</span>
+        <span>Adithya Peramuna</span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button header-link" href="https://github.com/AdithyaPeramuna">GitHub</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="top" class="container hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> Data science &amp; software development</p>
+        <h1 id="hero-title">Adithya <em>Peramuna</em></h1>
+        <p class="hero-description">I’m a data science student with a background in computing. I’ve built web applications and a recommender that suggests PC components using transaction data.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#projects">View projects</a>
+          <a class="button" href="#about">About me</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <div class="portrait-image">
+          <img src="assets/adithya-peramuna.webp" width="850" height="850" alt="Adithya Peramuna with hills in the background" fetchpriority="high">
+        </div>
+        <figcaption><span aria-hidden="true"></span> Data Science · London Metropolitan University</figcaption>
+      </figure>
+    </section>
+
+    <section id="projects" class="projects section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading project-heading">
+          <h2 id="projects-title">Selected projects</h2>
+          <p>Open a screenshot to explore each project’s interface.</p>
+        </div>
+
+        <article class="featured project" aria-labelledby="smart-title">
+          <div class="featured-copy">
+            <p class="eyebrow">Data science project</p>
+            <h3 id="smart-title">Smart Bundle Optimizer</h3>
+            <p>Suggests PC component add-ons based on what shoppers select, their intended use and their budget. It uses market basket analysis and FP-Growth to find products frequently purchased together and explains why each recommendation appears.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Python</li><li>Pandas</li><li>NumPy</li><li>Flask REST API</li><li>React.js</li><li>Vite</li><li>React Router</li><li>MySQL</li>
+            </ul>
+            <div class="gallery-links">
+              <span class="gallery-label">Screenshots</span>
+              <a class="screen-link" href="assets/smart-bundle-recommender.webp" data-caption="Component selection and customer profile">Recommender</a>
+              <a class="screen-link" href="assets/smart-bundle-results.webp" data-caption="Ranked component add-ons and the reasons behind each recommendation">Results</a>
+            </div>
+          </div>
+          <div class="featured-media">
+            <a class="project-cover" href="assets/smart-bundle-recommender.webp" data-gallery-index="0" aria-label="Open Smart Bundle Optimizer recommender screenshot">
+              <img src="assets/smart-bundle-recommender.webp" alt="Smart Bundle Optimizer interface with component selection, intended use and budget settings" width="1354" height="781" loading="lazy">
+            </a>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project project-card" aria-labelledby="sports-title">
+            <div class="card-media sports-media">
+              <a class="project-cover" href="assets/community-sports-home.webp" data-gallery-index="0" aria-label="Open Community Sports home screenshot">
+                <img src="assets/community-sports-home.webp" alt="Community Sports homepage with options to find facilities and become a member" width="1440" height="688" loading="lazy">
+              </a>
+            </div>
+            <div class="card-body">
+              <p class="eyebrow">Booking system</p>
+              <h3 id="sports-title">Community Sports Facilities Booking System</h3>
+              <p>Helps visitors find courts, fields and indoor venues, filter by type and location, and check availability before reserving a time.</p>
+              <ul class="tags" aria-label="Technologies">
+                <li>ASP.NET MVC</li><li>C#</li><li>SQL Server</li><li>Oracle SQL</li>
+              </ul>
+              <div class="gallery-links">
+                <span class="gallery-label">Screenshots</span>
+                <a class="screen-link" href="assets/community-sports-home.webp" data-caption="Community Sports homepage">Home</a>
+                <a class="screen-link" href="assets/community-sports-search.webp" data-caption="Facility search with location, date and time filters">Facility search</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project-card" aria-labelledby="grocers-title">
+            <div class="card-media grocers-media">
+              <a class="project-cover" href="assets/fresh-grocers-catalogue.webp" data-gallery-index="0" aria-label="Open Fresh Grocers catalogue screenshot">
+                <img src="assets/fresh-grocers-catalogue.webp" alt="Fresh Grocers product catalogue with grocery categories, prices and add-to-cart controls" width="451" height="317" loading="lazy">
+              </a>
+            </div>
+            <div class="card-body">
+              <p class="eyebrow">Grocery storefront</p>
+              <h3 id="grocers-title">Fresh Grocers</h3>
+              <p>A web-based grocery storefront with product categories, price filters and a shopping cart.</p>
+              <ul class="tags" aria-label="Technologies">
+                <li>ASP.NET MVC</li><li>C#</li><li>SQL Server</li>
+              </ul>
+              <div class="gallery-links">
+                <span class="gallery-label">Screenshots</span>
+                <a class="screen-link" href="assets/fresh-grocers-catalogue.webp" data-caption="Grocery catalogue with category and price filters">Catalogue</a>
+                <a class="screen-link" href="assets/fresh-grocers-home.webp" data-caption="Fresh Grocers homepage">Home</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project-card" aria-labelledby="velvet-title">
+            <div class="card-media velvet-media">
+              <a class="project-cover" href="assets/velvet-vogue-home.webp" data-gallery-index="0" aria-label="Open Velvet Vogue home screenshot">
+                <img src="assets/velvet-vogue-home.webp" alt="Velvet Vogue home with a featured collection and the 3D T-shirt preview" width="602" height="303" loading="lazy">
+              </a>
+            </div>
+            <div class="card-body">
+              <p class="eyebrow">Fashion e-commerce</p>
+              <h3 id="velvet-title">Velvet Vogue</h3>
+              <p>A fashion e-commerce website with browsable collections, a shopping cart and a 3D T-shirt preview built with Three.js.</p>
+              <ul class="tags" aria-label="Technologies">
+                <li>HTML/CSS/JS</li><li>Three.js</li><li>PHP</li><li>MySQL</li>
+              </ul>
+              <div class="gallery-links">
+                <span class="gallery-label">Screenshots</span>
+                <a class="screen-link" href="assets/velvet-vogue-home.webp" data-caption="Velvet Vogue storefront and 3D T-shirt preview">Home</a>
+                <a class="screen-link" href="assets/velvet-vogue-menswear.webp" data-caption="Men’s collection with product cards and prices">Men</a>
+                <a class="screen-link" href="assets/velvet-vogue-kidswear.webp" data-caption="Kids’ collection with product cards and prices">Kids</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="section-heading about-copy">
+          <h2 id="about-title">About me</h2>
+          <p>My computing background spans web development, REST APIs and relational databases. In my data science studies, I’m exploring how to turn transaction data into recommendations people can understand and use.</p>
+        </div>
+        <div class="skills">
+          <h3>Technical skills</h3>
+          <dl>
+            <div><dt>Data analysis</dt><dd>Python, Pandas, NumPy, market basket analysis</dd></div>
+            <div><dt>Web development</dt><dd>React.js, JavaScript, HTML, CSS, ASP.NET MVC, C#, PHP, Flask REST APIs</dd></div>
+            <div><dt>Databases</dt><dd>SQL Server, MySQL, Oracle SQL</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section education" aria-labelledby="education-title">
+      <div class="container education-layout">
+        <div class="section-heading">
+          <h2 id="education-title">Education</h2>
+        </div>
+        <div class="education-list">
+          <article>
+            <p class="eyebrow">Degree</p>
+            <h3>BSc (Hons) in Data Science (Top-Up)</h3>
+            <p>London Metropolitan University, UK</p>
+          </article>
+          <article>
+            <p class="eyebrow">Higher National Diploma</p>
+            <h3>Pearson BTEC Level 5 HND in Computing (RQF)</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="section-heading">
+          <h2 id="contact-title">Get in touch</h2>
+          <p>Connect with me on LinkedIn or explore my GitHub profile.</p>
+        </div>
+        <div class="actions">
+          <a class="button button-light" href="https://www.linkedin.com/in/adithya-peramuna-58b009333/">LinkedIn</a>
+          <a class="button" href="https://github.com/AdithyaPeramuna">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Adithya Peramuna</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog class="gallery-dialog" aria-labelledby="gallery-title">
+    <div class="gallery-inner">
+      <div class="gallery-header">
+        <h2 id="gallery-title"></h2>
+        <form method="dialog"><button class="button button-compact" autofocus>Close</button></form>
+      </div>
+      <figure class="gallery-figure">
+        <img class="gallery-image" alt="">
+        <figcaption class="gallery-caption"></figcaption>
+      </figure>
+      <div class="gallery-controls" aria-label="Screenshot controls">
+        <button class="button button-compact" type="button" data-step="-1">Previous</button>
+        <span class="gallery-count" aria-live="polite"></span>
+        <button class="button button-compact" type="button" data-step="1">Next</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
